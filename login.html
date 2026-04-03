@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - جامعة الغردقة</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="university-header">
+            <img src="hu_logo.png" alt="شعار جامعة الغردقة">
+            <h1>جامعة الغردقة</h1>
+            <p>نظام إدارة الدورات التدريبية</p>
+        </div>
+
+        <div class="login-card">
+            <h2>تسجيل الدخول</h2>
+
+            <form id="loginForm">
+                <div class="role-selection">
+                    <label>
+                        <input type="radio" name="role" value="admin" checked> مسؤول
+                    </label>
+                    <label>
+                        <input type="radio" name="role" value="instructor"> مدرب
+                    </label>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="كلمة المرور" required>
+                </div>
+
+                <button type="submit" class="login-btn">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
